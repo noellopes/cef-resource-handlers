@@ -23,15 +23,15 @@ sandbox = ["cef/sandbox"]
 linux-x11 = ["common/linux-x11"]
 
 [package.metadata.bootstrap]
-version = "5.3.8"
+version = "5.3.9"
 
 [dependencies]
-anyhow = "1.0.104"
+anyhow.workspace = true
 cef = { workspace = true, features = ["build-util"] }
 cef-resource-handlers = { path = "../.." }
 common = { package = "examples-common", path = "../common" }
-maud = "0.27.0"
+maud.workspace = true
 
 [build-dependencies]
-anyhow = "1.0.104"
+anyhow.workspace = true
 common-build = { package = "examples-common-build", path = "../common_build" }

@@ -8,8 +8,8 @@ publish = false
 path = "src/lib.rs"
 
 [dependencies]
-anyhow = "1.0.104"
-ureq = "3.4.2"
+anyhow.workspace = true
+ureq.workspace = true
 
 [target.'cfg(target_os = "windows")'.dependencies]
-embed-resource = "3.0.11"
+embed-resource.workspace = true
