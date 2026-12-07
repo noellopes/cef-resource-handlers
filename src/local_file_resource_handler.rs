@@ -28,7 +28,8 @@ impl LocalFileContentProvider {
     }
 
     fn file_size(file: &File) -> Option<usize> {
-        file.metadata().ok().map(|metadata| metadata.len() as usize)
+        let size = file.metadata().ok()?.len();
+        usize::try_from(size).ok()
     }
 
     fn from_file_path(file_path: &Path) -> Result<Self, std::io::Error> {
