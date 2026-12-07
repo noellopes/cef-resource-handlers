@@ -30,7 +30,7 @@ Add to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-cef-resource-handlers = "0.2.1"
+cef-resource-handlers = "0.2.2"
 ```
 
 ## Quick Start
@@ -244,7 +244,7 @@ impl WebPageHandler for MyPage {
 
 The same change applies to `ContentProvider`. For shared state, replace
 `register` with `register_with_context` and pass a `Clone + Send + Sync + 'static`
-context. The current `0.2.1` release uses CEF `154.0.0`; align any directly
+context. The current `0.2.2` release uses CEF `158.1.0`; align any directly
 pinned CEF dependencies in your application.
 
 ## License
